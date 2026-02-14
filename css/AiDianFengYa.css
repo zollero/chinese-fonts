@@ -1,0 +1,12 @@
+/* 爱点风雅黑 */
+@font-face {
+  font-family: 'AiDianFengYa';
+  src: url('../fonts/AiDianFengYa-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-aidianfengya {
+  font-family: 'AiDianFengYa', sans-serif;
+}

@@ -1,0 +1,12 @@
+/* 沉鱼落雁细体 */
+@font-face {
+  font-family: 'ChenYuluoyan';
+  src: url('../fonts/ChenYuluoyan-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-chenyuluoyan {
+  font-family: 'ChenYuluoyan', sans-serif;
+}

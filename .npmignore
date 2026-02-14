@@ -1,0 +1,7 @@
+# 不需要发布到 npm 的文件
+scripts/
+preview.html
+.git/
+.gitignore
+.DS_Store
+*.log

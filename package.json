@@ -1,0 +1,43 @@
+{
+  "name": "@aspect/chinese-fonts",
+  "version": "1.0.0",
+  "description": "精选中文字体集合，提供 CSS @font-face 声明，支持 Web 端快速引用",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "style": "css/index.css",
+  "files": [
+    "fonts/",
+    "css/",
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "add-font": "node scripts/add-font.js",
+    "build": "node scripts/build.js",
+    "prepublishOnly": "npm run build",
+    "release": "npm run build && npm publish --access public",
+    "release:patch": "npm version patch && npm run release",
+    "release:minor": "npm version minor && npm run release",
+    "release:major": "npm version major && npm run release",
+    "preview": "node scripts/preview.js"
+  },
+  "keywords": [
+    "chinese",
+    "fonts",
+    "中文字体",
+    "font-face",
+    "webfont",
+    "css",
+    "typography"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/user/chinese-fonts.git"
+  },
+  "homepage": "https://github.com/user/chinese-fonts#readme",
+  "bugs": {
+    "url": "https://github.com/user/chinese-fonts/issues"
+  }
+}
