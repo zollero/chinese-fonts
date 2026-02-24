@@ -2,3 +2,13 @@ node_modules/
 .DS_Store
 preview.html
 *.log
+
+# 构建产物（由 npm run build 自动生成）
+dist/
+css/
+wxss/
+index.js
+index.d.ts
+
+# woff2 由构建生成
+fonts/*.woff2

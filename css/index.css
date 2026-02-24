@@ -1,44 +1,34 @@
 /**
- * chinese-fonts — 精选中文字体集合
+ * custom-chinese-fonts — 精选中文字体集合，提供 CSS @font-face 声明，支持 Web 端快速引用
  * 自动生成，请勿手动修改
- * 生成时间: 2026-02-14T07:42:06.320Z
  */
 
 /* 爱点风雅黑 */
 @font-face {
   font-family: 'AiDianFengYa';
-  src: url('../fonts/AiDianFengYa-Black.ttf') format('truetype');
   font-weight: 900;
   font-style: normal;
   font-display: swap;
-}
-
-.font-aidianfengya {
-  font-family: 'AiDianFengYa', sans-serif;
+  src: url('../fonts/AiDianFengYa-Black.woff2') format('woff2'),
+       url('../fonts/AiDianFengYa-Black.ttf') format('truetype');
 }
 
 /* 沉鱼落雁细体 */
 @font-face {
   font-family: 'ChenYuluoyan';
-  src: url('../fonts/ChenYuluoyan-Thin.ttf') format('truetype');
   font-weight: 100;
   font-style: normal;
   font-display: swap;
-}
-
-.font-chenyuluoyan {
-  font-family: 'ChenYuluoyan', sans-serif;
+  src: url('../fonts/ChenYuluoyan-Thin.woff2') format('woff2'),
+       url('../fonts/ChenYuluoyan-Thin.ttf') format('truetype');
 }
 
 /* 京南波波黑粗体 */
 @font-face {
   font-family: 'JingNanBoBoHei';
-  src: url('../fonts/JingNanBoBoHei-Bold-2.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
-}
-
-.font-jingnanbobohei {
-  font-family: 'JingNanBoBoHei', sans-serif;
+  src: url('../fonts/JingNanBoBoHei-Bold-2.woff2') format('woff2'),
+       url('../fonts/JingNanBoBoHei-Bold-2.ttf') format('truetype');
 }
